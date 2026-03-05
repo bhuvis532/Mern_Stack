@@ -1,0 +1,99 @@
+.bg{
+    min-height: 100vh;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.top-bar {
+  display: flex;             
+  align-items: center;
+  gap: 110px;                 
+  padding: 15px 20px;
+  background: rgba(255, 255, 255, 0.85); 
+  border-radius: 12px;
+  width: 100%;        
+  margin: 20px auto;          
+}
+
+.my-nav-link {
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 15px;
+  font-weight: bold;
+  color: purple;
+  text-decoration: none;
+  box-sizing: border-box;
+  border: 3px solid purple;
+  border-radius: 8px;
+  background: white;          
+}
+
+.my-nav-link:hover {
+  background: purple;
+  color: white;
+}
+
+.purplle{
+    padding-left: 10px;
+    font-weight: bolder;
+    font-size: 25px;
+    color: purple;
+}
+.cont{
+  width: 500px;
+  margin: 0 auto;
+  align-items: center;
+  padding: 30px;
+  border: 2px solid purple;
+  border-radius: 15px;
+  margin-top: 100px;
+}
+.head{
+  font-size: 30px;
+  color: purple;
+  text-align: center;
+ font-weight: bolder;
+}
+.container{
+  margin:"0 auto"
+}
+.card{
+  margin-top: 60px;
+}
+
+
+.footer {
+  width: 100%;
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 40px;
+}
+
+.footer-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.footer-icons i {
+  cursor: pointer;
+}
+
+.footer-icons i:hover {
+  color: purple; /* purple */
+}
+
+.footer-text {
+  font-size: 20px;
+  color:purple;
+}
+
+.footer-text span {
+  color: purple;
+  
+}
